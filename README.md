@@ -1,0 +1,1 @@
+This repo is used to automate configuration of iDRAC devices utilizing bash scripts and Racadm commands. 
